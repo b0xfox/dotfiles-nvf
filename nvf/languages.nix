@@ -40,6 +40,16 @@
     format.enable = true;
   };
 
+  markdown = {
+    enable = true;
+    extensions = {
+      render-markdown-nvim = {
+        enable = true;
+        setupOpts = { };
+      };
+    };
+  };
+
   typescript.enable = true;
   python.enable = true;
   csharp.enable = true;
